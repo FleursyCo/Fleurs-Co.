@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personaliza tu taza | Fleurs & Co.</title>
+    <meta name="description" content="Personaliza tu taza eligiendo modelo, flores y detalles en Fleurs & Co.">
+    <meta name="author" content="Fleurs & Co.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Dancing+Script:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="personaliza.html">Personaliza tu taza</a></li>
+            <li><a href="recomendaciones.html">Recomendaciones</a></li>
+            <li><a href="carrito.html">Carrito</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li>
+                <button type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral" aria-label="Abrir menú" style="background: none; border: none; padding: 0; color: saddlebrown; cursor: pointer;">
+                    <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+                        <rect x="3" y="5" width="18" height="2.5" rx="1" fill="currentColor"/>
+                        <rect x="3" y="11" width="18" height="2.5" rx="1" fill="currentColor"/>
+                        <rect x="3" y="17" width="18" height="2.5" rx="1" fill="currentColor"/>
+                    </svg>
+                </button>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="menuLateral">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title">Menú</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="personaliza.html">Personaliza tu taza</a></li>
+                <li><a href="recomendaciones.html">Recomendaciones</a></li>
+                <li><a href="carrito.html">Carrito</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <header>
+        <h1>Personaliza tu taza</h1>
+        <h2>Elige el modelo, las flores y los detalles. El precio se actualiza solo.</h2>
+    </header>
+
+    <main>
+        <h2>Arma tu diseño</h2>
+
+        <label for="modelo">Modelo de taza</label>
+        <select id="modelo">
+            <optgroup label="Tazas base">
+                <option value="450" data-nombre="Taza clásica">Taza clásica ($450)</option>
+                <option value="500" data-nombre="Taza con asa floral">Taza con asa floral ($500)</option>
+                <option value="300" data-nombre="Tacita">Tacita ($300)</option>
+            </optgroup>
+            <optgroup label="Diseños del catálogo">
+                <option value="500" data-nombre="Orquídea">Orquídea ($500)</option>
+                <option value="550" data-nombre="Flor azul">Flor azul ($550)</option>
+                <option value="600" data-nombre="Orquídeas rosas">Orquídeas rosas ($600)</option>
+                <option value="650" data-nombre="Hibiscus">Hibiscus ($650)</option>
+                <option value="500" data-nombre="Flor de cerezo">Flor de cerezo ($500)</option>
+                <option value="500" data-nombre="Tulipanes">Tulipanes ($500)</option>
+            </optgroup>
+        </select>
+
+        <h3 class="fs-4 mt-4">Flores (+$50 cada una)</h3>
+        <div class="d-flex flex-wrap gap-4">
+            <div class="d-flex align-items-center gap-2">
+                <input type="checkbox" id="f-orquidea" name="flor" data-nombre="Orquídea">
+                <label for="f-orquidea" class="mb-0 mt-0">Orquídea</label>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <input type="checkbox" id="f-flor-azul" name="flor" data-nombre="Flor azul">
+                <label for="f-flor-azul" class="mb-0 mt-0">Flor azul</label>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <input type="checkbox" id="f-orquideas-rosas" name="flor" data-nombre="Orquídeas rosas">
+                <label for="f-orquideas-rosas" class="mb-0 mt-0">Orquídeas rosas</label>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <input type="checkbox" id="f-hibiscus" name="flor" data-nombre="Hibiscus">
+                <label for="f-hibiscus" class="mb-0 mt-0">Hibiscus</label>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <input type="checkbox" id="f-flor-cerezo" name="flor" data-nombre="Flor de cerezo">
+                <label for="f-flor-cerezo" class="mb-0 mt-0">Flor de cerezo</label>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <input type="checkbox" id="f-tulipanes" name="flor" data-nombre="Tulipanes">
+                <label for="f-tulipanes" class="mb-0 mt-0">Tulipanes</label>
+            </div>
+        </div>
+
+        <h3 class="fs-4 mt-4">Detalles (+$30 cada uno)</h3>
+        <div class="d-flex flex-wrap gap-4">
+            <div class="d-flex align-items-center gap-2">
+                <input type="checkbox" id="d-listones" name="detalle" data-nombre="Listones">
+                <label for="d-listones" class="mb-0 mt-0">Listones.</label>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <input type="checkbox" id="d-accesorios" name="detalle" data-nombre="Accesorios">
+                <label for="d-accesorios" class="mb-0 mt-0">Accesorios.</label>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <input type="checkbox" id="d-nombre" name="detalle" data-nombre="Nombre grabado">
+                <label for="d-nombre" class="mb-0 mt-0">Nombre grabado.</label>
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <button type="button" id="ver" class="btn-fleurs">Ver mi diseño</button>
+            <button type="button" id="agregar" class="btn-fleurs">Agregar al carrito</button>
+        </div>
+
+        <p id="resumen"></p>
+        <p id="precio" class="small mt-3"></p>
+    </main>
+
+    <footer>
+        <p>Fleurs & Co. | Síguenos en Instagram, TikTok y Facebook</p>
+        <p>&copy; Escuela Bancaria y Comercial, S.C.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const CLAVE = 'carrito';
+        const modelo = document.getElementById('modelo');
+        const flores = document.querySelectorAll('input[name="flor"]');
+        const detalles = document.querySelectorAll('input[name="detalle"]');
+        const resumenEl = document.getElementById('resumen');
+        const precioEl = document.getElementById('precio');
+
+        function leerCarrito() {
+            return JSON.parse(localStorage.getItem(CLAVE)) || [];
+        }
+
+        function guardarCarrito(carrito) {
+            localStorage.setItem(CLAVE, JSON.stringify(carrito));
+        }
+
+        function floresElegidas() {
+            return [...flores].filter(f => f.checked).map(f => f.dataset.nombre);
+        }
+
+        function detallesElegidos() {
+            return [...detalles].filter(d => d.checked).map(d => d.dataset.nombre);
+        }
+
+        function calcularTotal() {
+            let total = Number(modelo.value);
+            total += floresElegidas().length * 50;
+            total += detallesElegidos().length * 30;
+            return total;
+        }
+
+        function actualizarPrecio() {
+            precioEl.textContent = 'Precio: $' + calcularTotal();
+        }
+
+        function armarNombre() {
+            const nombreModelo = modelo.options[modelo.selectedIndex].dataset.nombre;
+            let nombre = nombreModelo;
+            const f = floresElegidas();
+            const d = detallesElegidos();
+            if (f.length > 0) nombre += ' con ' + f.join(', ');
+            if (d.length > 0) nombre += ' + ' + d.join(', ');
+            return nombre;
+        }
+
+        modelo.addEventListener('change', actualizarPrecio);
+        flores.forEach(f => f.addEventListener('change', actualizarPrecio));
+        detalles.forEach(d => d.addEventListener('change', actualizarPrecio));
+
+        document.getElementById('ver').addEventListener('click', () => {
+            resumenEl.textContent = 'Tu diseño: ' + armarNombre();
+            actualizarPrecio();
+        });
+
+        document.getElementById('agregar').addEventListener('click', () => {
+            if (floresElegidas().length === 0) {
+                alert('Elige al menos una flor.');
+                return;
+            }
+
+            const carrito = leerCarrito();
+            carrito.push({
+                nombre: armarNombre(),
+                precio: calcularTotal(),
+                cantidad: 1
+            });
+            guardarCarrito(carrito);
+            alert('¡Tu taza se agregó al carrito!');
+        });
+
+        actualizarPrecio();
+    </script>
+</body>
+
+</html>
